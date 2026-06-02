@@ -44,10 +44,10 @@ Internet (numeone.com)
 
 | Hostname | Rôle | IP |
 |---|---|---|
-| NM-FW01 | Fortinet Firewall | 10.12.110.100 |
-| NM-RP01 | Nginx Reverse Proxy | 10.12.40.11 |
-| NM-DOCK01 | Docker Engine (app) | 10.12.40.12 |
-| NM-DB01 | PostgreSQL 17 | 10.12.40.13 |
+| NM-FW01 | Fortinet Firewall | 10.12.90.1 |
+| NM-RP01 | Nginx Reverse Proxy | 10.12.10.101 |
+| NM-DOCK01 | Docker Engine (app) | 10.12.10.100 |
+| NM-DB01 | PostgreSQL 17 | 10.12.40.110 |
 
 ### Conteneurs Docker (NM-DOCK01)
 
