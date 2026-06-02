@@ -1,0 +1,30 @@
+{
+  "name": "numeone-nuxt",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Numéone - Site web en Nuxt 3",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^3.13.2",
+    "vue": "^3.5.13",
+    "clsx": "2.1.1",
+    "tailwind-merge": "2.5.4",
+    "class-variance-authority": "^0.7.0",
+    "lucide-vue-next": "^0.453.0",
+    "radix-vue": "^1.9.0"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.12.2",
+    "tailwindcss": "3.4.16",
+    "tailwindcss-animate": "1.0.7",
+    "typescript": "^5.6.3",
+    "@types/node": "^22.9.1"
+  }
+}
